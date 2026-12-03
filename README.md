@@ -16,10 +16,10 @@ Previously, Jasper's adventures included working at MLH as the Summer 2025 engin
 
 #### 👷 The latest repos I've pushed to
 
-- [`@jaspermayone/website`](https://github.com/jaspermayone/website) - _"Personal Website for @jaspermayone."_ **(3 days ago)**
-- [`@jaspermayone/phial`](https://github.com/jaspermayone/phial) - _"Memory server for coding agents: one record per memory, served over MCP"_ **(3 days ago)**
+- [`@jaspermayone/phial`](https://github.com/jaspermayone/phial) - _"Memory server for coding agents: one record per memory, served over MCP"_ **(today)**
+- [`@jaspermayone/cv`](https://github.com/jaspermayone/cv) - _"My CV"_ **(1 day ago)**
+- [`@jaspermayone/website`](https://github.com/jaspermayone/website) - _"Personal Website for @jaspermayone."_ **(4 days ago)**
 - [`@patchworklabsorg/krater`](https://github.com/patchworklabsorg/krater) - _"The management utility for Project Ganymede"_ **(1 week ago)**
-- [`@patchworklabsorg/weave`](https://github.com/patchworklabsorg/weave) - _"The central identity provider for Patchwork Labs."_ **(2 weeks ago)**
 
 #### 🌱 My latest projects
 
@@ -29,8 +29,8 @@ Previously, Jasper's adventures included working at MLH as the Summer 2025 engin
 
 #### 🍴 My recent forks
 
-- [entire-judge](https://github.com/jaspermayone-forks/entire-judge) - Hackathon-jury insights plugin for Entire: judge lenses over a submission's brain (deterministic authenticity/effort + LLM-judged prompting/idea-execution), JSON, TUI, and advisory ranking
-- [workspacex](https://github.com/jaspermayone-forks/workspacex) - Agent Workspaces in Your Terminal
+- [copper-kicad-mcp](https://github.com/jaspermayone-forks/copper-kicad-mcp) - MCP server that lets any AI app design real, orderable KiCad boards: schematic, LCSC parts, PCB routing, ERC/DRC, JLCPCB fab files.
+- [openaeo](https://github.com/jaspermayone-forks/openaeo) - 
 
 ---
 
