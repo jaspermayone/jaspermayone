@@ -16,10 +16,10 @@ Previously, Jasper's adventures included working at MLH as the Summer 2025 engin
 
 #### 👷 The latest repos I've pushed to
 
+- [`@patchworklabsorg/stash`](https://github.com/patchworklabsorg/stash) - _"The Patchwork Labs archive: web pages, repositories, documents and media, kept as submitted"_ **(today)**
+- [`@patchworklabsorg/krater`](https://github.com/patchworklabsorg/krater) - _"The management utility for Project Ganymede"_ **(today)**
 - [`@patchworklabsorg/patchworklabs.org`](https://github.com/patchworklabsorg/patchworklabs.org) - _""_ **(1 day ago)**
-- [`@WITCal/trmnl-plugin`](https://github.com/WITCal/trmnl-plugin) - _"TRMNL e-paper plugin that shows a WIT student's class day from WIT Calendar"_ **(1 day ago)**
-- [`@patchworklabsorg/infra`](https://github.com/patchworklabsorg/infra) - _"patchwork declarative infra"_ **(1 day ago)**
-- [`@patchworklabsorg/weave`](https://github.com/patchworklabsorg/weave) - _"The central identity provider for Patchwork Labs."_ **(1 day ago)**
+- [`@patchworklabsorg/dns`](https://github.com/patchworklabsorg/dns) - _"Declarative DNS Infrastructure for Patchwork Labs"_ **(1 day ago)**
 
 #### 🌱 My latest projects
 
