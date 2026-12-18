@@ -17,15 +17,15 @@ Previously, Jasper's adventures included working at MLH as the Summer 2025 engin
 #### 👷 The latest repos I've pushed to
 
 - [`@patchworklabsorg/infra`](https://github.com/patchworklabsorg/infra) - _"patchwork declarative infra"_ **(1 day ago)**
-- [`@patchworklabsorg/krater`](https://github.com/patchworklabsorg/krater) - _"The management utility for Project Ganymede"_ **(2 days ago)**
 - [`@patchworklabsorg/stash`](https://github.com/patchworklabsorg/stash) - _"The Patchwork Labs archive: web pages, repositories, documents and media, kept as submitted"_ **(2 days ago)**
-- [`@patchworklabsorg/dns`](https://github.com/patchworklabsorg/dns) - _"Declarative DNS Infrastructure for Patchwork Labs"_ **(4 days ago)**
+- [`@patchworklabsorg/krater`](https://github.com/patchworklabsorg/krater) - _"The management utility for Project Ganymede"_ **(2 days ago)**
+- [`@patchworklabsorg/patchworklabs.org`](https://github.com/patchworklabsorg/patchworklabs.org) - _""_ **(4 days ago)**
 
 #### 🌱 My latest projects
 
+- [`@jaspermayone/pdw`](https://github.com/jaspermayone/pdw) - _""_
 - [`@jaspermayone/find-the-link`](https://github.com/jaspermayone/find-the-link) - _"An agent skill that finds the link behind a "comment LINK and I'll DM you" post, without the comment."_
 - [`@jaspermayone/phial`](https://github.com/jaspermayone/phial) - _"Memory server for coding agents: one record per memory, served over MCP"_
-- [`@jaspermayone/asset-scanner`](https://github.com/jaspermayone/asset-scanner) - _"Use your phone as a barcode scanner for your laptop. Two-field asset inventory, no dependencies, no app."_
 
 #### 🍴 My recent forks
 
