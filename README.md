@@ -17,9 +17,9 @@ Previously, Jasper's adventures included working at MLH as the Summer 2025 engin
 #### 👷 The latest repos I've pushed to
 
 - [`@phishdirectory/core`](https://github.com/phishdirectory/core) - _"monolith powering most of phish.directory"_ **(today)**
-- [`@patchworklabsorg/weave`](https://github.com/patchworklabsorg/weave) - _"The central identity provider for Patchwork Labs."_ **(1 day ago)**
 - [`@patchworklabsorg/stash`](https://github.com/patchworklabsorg/stash) - _"The Patchwork Labs archive: web pages, repositories, documents and media, kept as submitted"_ **(1 day ago)**
 - [`@jaspermayone/encoded_ids`](https://github.com/jaspermayone/encoded_ids) - _""_ **(1 day ago)**
+- [`@patchworklabsorg/weave`](https://github.com/patchworklabsorg/weave) - _"The central identity provider for Patchwork Labs."_ **(1 day ago)**
 
 #### 🌱 My latest projects
 
