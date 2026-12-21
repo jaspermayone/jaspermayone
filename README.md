@@ -16,8 +16,8 @@ Previously, Jasper's adventures included working at MLH as the Summer 2025 engin
 
 #### 👷 The latest repos I've pushed to
 
-- [`@patchworklabsorg/infra`](https://github.com/patchworklabsorg/infra) - _"patchwork declarative infra"_ **(1 day ago)**
 - [`@patchworklabsorg/stash`](https://github.com/patchworklabsorg/stash) - _"The Patchwork Labs archive: web pages, repositories, documents and media, kept as submitted"_ **(1 day ago)**
+- [`@patchworklabsorg/infra`](https://github.com/patchworklabsorg/infra) - _"patchwork declarative infra"_ **(1 day ago)**
 - [`@patchworklabsorg/krater`](https://github.com/patchworklabsorg/krater) - _"The management utility for Project Ganymede"_ **(1 day ago)**
 - [`@phishdirectory/core`](https://github.com/phishdirectory/core) - _"monolith powering most of phish.directory"_ **(2 days ago)**
 
@@ -33,24 +33,6 @@ Previously, Jasper's adventures included working at MLH as the Summer 2025 engin
 - [openaeo](https://github.com/jaspermayone-forks/openaeo) - 
 
 ---
-
-### 🗃️ _Project Archives_:
-
-#### 🌱 Personal Projects:
-- [ZipMerge](https://github.com/jaspermayone/ZipMerge) - Simple App to help @jaspermayone make it through COMP1050 with a professor who won't use version controll.
-- [strings](https://github.com/jaspermayone/strings) - simple strings server for the wentworth coding club / my personal use
-- [calendar-backend](https://github.com/WITCodingClub/calendar-backend) - Gets Wentworth University courses and helps put them in your google calendar.
-- [boxcar](https://github.com/jaspermayone/boxcar) - My opinionated ruby on rails template
-- [@jaspermayone/logger](https://github.com/jaspermayone/logger) - Oooooh! Logs! Shiny!
-
-#### Attributions:
-- [@kcoderhtml/slackbot-ultimate-template](https://github.com/kcoderhtml/slackbot-ultimate-template?tab=readme-ov-file#template-example)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/snake/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="assets/snake/github-contribution-grid-snake.svg" />
-</picture>
 
 <sup><em>readme auto updates on the hour via
   <a href="https://github.com/taciturnaxolotl/markscribe">
