@@ -41,6 +41,4 @@ I'm Jasper (he/they). I'm a computer science student at [Wentworth](https://wit.
 - [{{.Name}}]({{.URL}}){{with .Description}} - {{.}}{{end}}
 {{- end}}
 
----
-
 <sub>This page updates on the hour with <a href="https://github.com/taciturnaxolotl/markscribe"><code>taciturnaxolotl/markscribe</code></a>. There's more on <a href="https://jaspermayone.com">jaspermayone.com</a>.</sub>

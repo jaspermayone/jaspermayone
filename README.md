@@ -44,6 +44,4 @@ I'm Jasper (he/they). I'm a computer science student at [Wentworth](https://wit.
 - [copper-kicad-mcp](https://github.com/jaspermayone-forks/copper-kicad-mcp) - MCP server that lets any AI app design real, orderable KiCad boards: schematic, LCSC parts, PCB routing, ERC/DRC, JLCPCB fab files.
 - [openaeo](https://github.com/jaspermayone-forks/openaeo)
 
----
-
 <sub>This page updates on the hour with <a href="https://github.com/taciturnaxolotl/markscribe"><code>taciturnaxolotl/markscribe</code></a>. There's more on <a href="https://jaspermayone.com">jaspermayone.com</a>.</sub>
