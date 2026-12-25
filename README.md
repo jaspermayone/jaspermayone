@@ -1,46 +1,49 @@
-# Jasper Mayone (he/they)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/masthead-dark.svg">
+    <img alt="Jasper Mayone" src="assets/masthead-light.svg" width="742">
+  </picture>
+</p>
 
-Jasper Mayone [he/they] is a 20-year-old college student from rural Vermont, currently residing in Boston.
+<p align="center">
+  <a href="https://jaspermayone.com">jaspermayone.com</a> ·
+  <a href="https://jaspermayone.com/blog">Blog</a> ·
+  <a href="https://jaspermayone.com/photos">Photos</a> ·
+  <a href="https://jaspermayone.com/portfolio">Portfolio</a> ·
+  <a href="https://jaspermayone.com/contact">Contact</a>
+</p>
 
-A computer science major at Wentworth Institute of Technology in Boston, Massachusetts. When not in school or at work, Jasper's hobbies include reading, being in the great outdoors, photography, computer programming, cooking, and running away to join the circus.
+I'm Jasper (he/they). I'm a computer science student at [Wentworth](https://wit.edu) in Boston, and I grew up in rural Vermont. Outside of school I run [Patchwork Labs](https://patchworklabs.org), a nonprofit I started to support the next generation of makers, and I'm the lead maintainer of [phish.directory](https://phish.directory). When I'm not at school or work I like reading, being outdoors, cooking, [taking photos](https://jaspermayone.com/photos), and running away to join the circus.
 
-An avid organizer and big picture thinker, you can often find them scheming up some sort of business venture. From developing a small app to drafting large scale plans for a world domination scheme, Jasper is always looking for ways to combine their diverse interests and skills into enterprising projects. This knack for organization and leadership has opened doors for Jasper to take on exciting roles in various projects and adventures, both close to home and abroad.
+#### Where I am right now
 
-Recently they've been focusing their time (outside of their degree) on Patchwork Labs, a nonprofit they started with the mission to bring back creativity and support the next generation of makers.
+<a href="https://jaspermayone.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://jaspermayone.com/api/location/map?theme=dark">
+    <img alt="Map of where I am right now" src="https://jaspermayone.com/api/location/map" width="742">
+  </picture>
+</a>
 
-Jasper is also passionate about making the internet a safer place! They contribute to several open source projects focused on web security and privacy, including phish.directory, a free and open source phishing directory, for which Jasper serves as the lead maintainer.
+<sub>The pin follows my phone. It shows the area I'm in, not my exact spot.</sub>
 
-Previously, Jasper's adventures included working at MLH as the Summer 2025 engineering intern, a month-long trip to Rwanda, where they filmed a documentary and managed production for their fellow students' films. They also played a key role in the Waitsfield Elementary PTA's Annual Ski & Skate sale, co-coordinated large scale climate conferences called “See Change Sessions” with thousands of attendees, and enjoyed concerts by AJR, Sammy Rae & the Friends, and Lake Street Dive.
-
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://jaspermayone.com/api/location/map?theme=dark">
-  <img alt="Map of where I am right now" src="https://jaspermayone.com/api/location/map" width="742">
-</picture>
-
-#### 👷 The latest repos I've pushed to
+#### Lately I've pushed to
 
 - [`@patchworklabsorg/infra`](https://github.com/patchworklabsorg/infra) - _"patchwork declarative infra"_ **(today)**
 - [`@jaspermayone/website`](https://github.com/jaspermayone/website) - _"Personal Website for @jaspermayone."_ **(today)**
-- [`@patchworklabsorg/patchworklabs.org`](https://github.com/patchworklabsorg/patchworklabs.org) - _""_ **(1 day ago)**
+- [`@patchworklabsorg/patchworklabs.org`](https://github.com/patchworklabsorg/patchworklabs.org) **(1 day ago)**
 - [`@patchworklabsorg/weave`](https://github.com/patchworklabsorg/weave) - _"The central identity provider for Patchwork Labs."_ **(1 day ago)**
 
-#### 🌱 My latest projects
+#### New projects
 
 - [`@jaspermayone/find-the-link`](https://github.com/jaspermayone/find-the-link) - _"An agent skill that finds the link behind a "comment LINK and I'll DM you" post, without the comment."_
 - [`@jaspermayone/phial`](https://github.com/jaspermayone/phial) - _"Memory server for coding agents: one record per memory, served over MCP"_
 - [`@jaspermayone/asset-scanner`](https://github.com/jaspermayone/asset-scanner) - _"Use your phone as a barcode scanner for your laptop. Two-field asset inventory, no dependencies, no app."_
 
-#### 🍴 My recent forks
+#### Recent forks
 
 - [copper-kicad-mcp](https://github.com/jaspermayone-forks/copper-kicad-mcp) - MCP server that lets any AI app design real, orderable KiCad boards: schematic, LCSC parts, PCB routing, ERC/DRC, JLCPCB fab files.
-- [openaeo](https://github.com/jaspermayone-forks/openaeo) - 
+- [openaeo](https://github.com/jaspermayone-forks/openaeo)
 
 ---
 
-<sup><em>readme auto updates on the hour via
-  <a href="https://github.com/taciturnaxolotl/markscribe">
-    <code>taciturnaxolotl/markscribe</code>
-  </a>
-</em></sup>
+<sub>This page updates on the hour with <a href="https://github.com/taciturnaxolotl/markscribe"><code>taciturnaxolotl/markscribe</code></a>. There's more on <a href="https://jaspermayone.com">jaspermayone.com</a>.</sub>

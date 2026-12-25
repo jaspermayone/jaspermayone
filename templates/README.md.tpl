@@ -1,43 +1,46 @@
-# Jasper Mayone (he/they)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/masthead-dark.svg">
+    <img alt="Jasper Mayone" src="assets/masthead-light.svg" width="742">
+  </picture>
+</p>
 
-Jasper Mayone [he/they] is a 20-year-old college student from rural Vermont, currently residing in Boston.
+<p align="center">
+  <a href="https://jaspermayone.com">jaspermayone.com</a> ·
+  <a href="https://jaspermayone.com/blog">Blog</a> ·
+  <a href="https://jaspermayone.com/photos">Photos</a> ·
+  <a href="https://jaspermayone.com/portfolio">Portfolio</a> ·
+  <a href="https://jaspermayone.com/contact">Contact</a>
+</p>
 
-A computer science major at Wentworth Institute of Technology in Boston, Massachusetts. When not in school or at work, Jasper's hobbies include reading, being in the great outdoors, photography, computer programming, cooking, and running away to join the circus.
+I'm Jasper (he/they). I'm a computer science student at [Wentworth](https://wit.edu) in Boston, and I grew up in rural Vermont. Outside of school I run [Patchwork Labs](https://patchworklabs.org), a nonprofit I started to support the next generation of makers, and I'm the lead maintainer of [phish.directory](https://phish.directory). When I'm not at school or work I like reading, being outdoors, cooking, [taking photos](https://jaspermayone.com/photos), and running away to join the circus.
 
-An avid organizer and big picture thinker, you can often find them scheming up some sort of business venture. From developing a small app to drafting large scale plans for a world domination scheme, Jasper is always looking for ways to combine their diverse interests and skills into enterprising projects. This knack for organization and leadership has opened doors for Jasper to take on exciting roles in various projects and adventures, both close to home and abroad.
+#### Where I am right now
 
-Recently they've been focusing their time (outside of their degree) on Patchwork Labs, a nonprofit they started with the mission to bring back creativity and support the next generation of makers.
+<a href="https://jaspermayone.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://jaspermayone.com/api/location/map?theme=dark">
+    <img alt="Map of where I am right now" src="https://jaspermayone.com/api/location/map" width="742">
+  </picture>
+</a>
 
-Jasper is also passionate about making the internet a safer place! They contribute to several open source projects focused on web security and privacy, including phish.directory, a free and open source phishing directory, for which Jasper serves as the lead maintainer.
+<sub>The pin follows my phone. It shows the area I'm in, not my exact spot.</sub>
 
-Previously, Jasper's adventures included working at MLH as the Summer 2025 engineering intern, a month-long trip to Rwanda, where they filmed a documentary and managed production for their fellow students' films. They also played a key role in the Waitsfield Elementary PTA's Annual Ski & Skate sale, co-coordinated large scale climate conferences called “See Change Sessions” with thousands of attendees, and enjoyed concerts by AJR, Sammy Rae & the Friends, and Lake Street Dive.
-
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://jaspermayone.com/api/location/map?theme=dark">
-  <img alt="Map of where I am right now" src="https://jaspermayone.com/api/location/map" width="742">
-</picture>
-
-#### 👷 The latest repos I've pushed to
+#### Lately I've pushed to
 {{range recentContributions 4}}
-- [`@{{.Repo.Owner}}/{{.Repo.Name}}`]({{.Repo.URL}}) - _"{{.Repo.Description}}"_ **({{humanize .OccurredAt}})**
+- [`@{{.Repo.Owner}}/{{.Repo.Name}}`]({{.Repo.URL}}){{with .Repo.Description}} - _"{{.}}"_{{end}} **({{humanize .OccurredAt}})**
 {{- end}}
 
-#### 🌱 My latest projects
+#### New projects
 {{range recentCreatedRepos "jaspermayone" 3}}
-- [`@{{.Owner}}/{{.Name}}`]({{.URL}}) - _"{{.Description}}"_
+- [`@{{.Owner}}/{{.Name}}`]({{.URL}}){{with .Description}} - _"{{.}}"_{{end}}
 {{- end}}
 
-#### 🍴 My recent forks
+#### Recent forks
 {{range recentForkedRepos "jaspermayone-forks" 2}}
-- [{{.Name}}]({{.URL}}) - {{.Description}}
+- [{{.Name}}]({{.URL}}){{with .Description}} - {{.}}{{end}}
 {{- end}}
 
 ---
 
-<sup><em>readme auto updates on the hour via
-  <a href="https://github.com/taciturnaxolotl/markscribe">
-    <code>taciturnaxolotl/markscribe</code>
-  </a>
-</em></sup>
+<sub>This page updates on the hour with <a href="https://github.com/taciturnaxolotl/markscribe"><code>taciturnaxolotl/markscribe</code></a>. There's more on <a href="https://jaspermayone.com">jaspermayone.com</a>.</sub>
