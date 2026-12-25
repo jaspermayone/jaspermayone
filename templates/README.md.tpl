@@ -14,6 +14,11 @@ Previously, Jasper's adventures included working at MLH as the Summer 2025 engin
 
 ---
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://jaspermayone.com/api/location/map?theme=dark">
+  <img alt="Map of where I am right now" src="https://jaspermayone.com/api/location/map" width="742">
+</picture>
+
 #### 👷 The latest repos I've pushed to
 {{range recentContributions 4}}
 - [`@{{.Repo.Owner}}/{{.Repo.Name}}`]({{.Repo.URL}}) - _"{{.Repo.Description}}"_ **({{humanize .OccurredAt}})**
