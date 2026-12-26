@@ -28,9 +28,9 @@ I'm Jasper (he/they). I'm a computer science student at [Wentworth](https://wit.
 
 #### Lately I've pushed to
 
-- [`@patchworklabsorg/stash`](https://github.com/patchworklabsorg/stash) - _"The Patchwork Labs archive: web pages, repositories, documents and media, kept as submitted"_ **(today)**
 - [`@patchworklabsorg/infra`](https://github.com/patchworklabsorg/infra) - _"patchwork declarative infra"_ **(today)**
 - [`@jaspermayone/website`](https://github.com/jaspermayone/website) - _"Personal Website for @jaspermayone."_ **(today)**
+- [`@patchworklabsorg/krater`](https://github.com/patchworklabsorg/krater) - _"The management utility for Project Ganymede"_ **(today)**
 - [`@patchworklabsorg/weave`](https://github.com/patchworklabsorg/weave) - _"The central identity provider for Patchwork Labs."_ **(today)**
 
 #### New projects
