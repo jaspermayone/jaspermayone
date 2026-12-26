@@ -28,16 +28,16 @@ I'm Jasper (he/they). I'm a computer science student at [Wentworth](https://wit.
 
 #### Lately I've pushed to
 
-- [`@patchworklabsorg/infra`](https://github.com/patchworklabsorg/infra) - _"patchwork declarative infra"_ **(1 day ago)**
-- [`@jaspermayone/website`](https://github.com/jaspermayone/website) - _"Personal Website for @jaspermayone."_ **(1 day ago)**
-- [`@patchworklabsorg/patchworklabs.org`](https://github.com/patchworklabsorg/patchworklabs.org) **(2 days ago)**
-- [`@patchworklabsorg/weave`](https://github.com/patchworklabsorg/weave) - _"The central identity provider for Patchwork Labs."_ **(2 days ago)**
+- [`@patchworklabsorg/stash`](https://github.com/patchworklabsorg/stash) - _"The Patchwork Labs archive: web pages, repositories, documents and media, kept as submitted"_ **(today)**
+- [`@patchworklabsorg/infra`](https://github.com/patchworklabsorg/infra) - _"patchwork declarative infra"_ **(today)**
+- [`@jaspermayone/website`](https://github.com/jaspermayone/website) - _"Personal Website for @jaspermayone."_ **(today)**
+- [`@patchworklabsorg/weave`](https://github.com/patchworklabsorg/weave) - _"The central identity provider for Patchwork Labs."_ **(today)**
 
 #### New projects
 
+- [`@jaspermayone/dots`](https://github.com/jaspermayone/dots) - _"Nix flake and dotfiles for my machines"_
 - [`@jaspermayone/find-the-link`](https://github.com/jaspermayone/find-the-link) - _"An agent skill that finds the link behind a "comment LINK and I'll DM you" post, without the comment."_
 - [`@jaspermayone/phial`](https://github.com/jaspermayone/phial) - _"Memory server for coding agents: one record per memory, served over MCP"_
-- [`@jaspermayone/asset-scanner`](https://github.com/jaspermayone/asset-scanner) - _"Use your phone as a barcode scanner for your laptop. Two-field asset inventory, no dependencies, no app."_
 
 #### Recent forks
 
