@@ -30,8 +30,8 @@ I'm Jasper (he/they). I'm a computer science student at [Wentworth](https://wit.
 
 - [`@jaspermayone/dots`](https://github.com/jaspermayone/dots) - _"Nix flake and dotfiles for my machines"_ **(1 day ago)**
 - [`@patchworklabsorg/infra`](https://github.com/patchworklabsorg/infra) - _"patchwork declarative infra"_ **(1 day ago)**
-- [`@patchworklabsorg/krater`](https://github.com/patchworklabsorg/krater) - _"The management utility for Project Ganymede"_ **(1 day ago)**
 - [`@jaspermayone/website`](https://github.com/jaspermayone/website) - _"Personal Website for @jaspermayone."_ **(1 day ago)**
+- [`@patchworklabsorg/krater`](https://github.com/patchworklabsorg/krater) - _"The management utility for Project Ganymede"_ **(1 day ago)**
 
 #### New projects
 
