@@ -28,16 +28,16 @@ I'm Jasper (he/they). I'm a computer science student at [Wentworth](https://wit.
 
 #### Lately I've pushed to
 
-- [`@patchworklabsorg/infra`](https://github.com/patchworklabsorg/infra) - _"patchwork declarative infra"_ **(1 day ago)**
-- [`@patchworklabsorg/krater`](https://github.com/patchworklabsorg/krater) - _"The management utility for Project Ganymede"_ **(1 day ago)**
-- [`@patchworklabsorg/stash`](https://github.com/patchworklabsorg/stash) - _"The Patchwork Labs archive: web pages, repositories, documents and media, kept as submitted"_ **(1 day ago)**
-- [`@jaspermayone/dots`](https://github.com/jaspermayone/dots) - _"Nix flake and dotfiles for my machines"_ **(4 days ago)**
+- [`@jaspermayone/dots`](https://github.com/jaspermayone/dots) - _"Nix flake and dotfiles for my machines"_ **(today)**
+- [`@patchworklabsorg/infra`](https://github.com/patchworklabsorg/infra) - _"patchwork declarative infra"_ **(today)**
+- [`@patchworklabsorg/weave`](https://github.com/patchworklabsorg/weave) - _"The central identity provider for Patchwork Labs."_ **(today)**
+- [`@patchworklabsorg/stash`](https://github.com/patchworklabsorg/stash) - _"The Patchwork Labs archive: web pages, repositories, documents and media, kept as submitted"_ **(today)**
 
 #### New projects
 
+- [`@jaspermayone/reap-worktrees`](https://github.com/jaspermayone/reap-worktrees) - _"An agent skill that finds the git worktrees whose work has landed, and removes only those."_
 - [`@jaspermayone/dots`](https://github.com/jaspermayone/dots) - _"Nix flake and dotfiles for my machines"_
 - [`@jaspermayone/find-the-link`](https://github.com/jaspermayone/find-the-link) - _"An agent skill that finds the link behind a "comment LINK and I'll DM you" post, without the comment."_
-- [`@jaspermayone/phial`](https://github.com/jaspermayone/phial) - _"Memory server for coding agents: one record per memory, served over MCP"_
 
 #### Recent forks
 
